@@ -70,7 +70,7 @@ with sync_playwright() as pw:
     submit=form.locator('[type="submit"]')
     submit.click()
     assert not captured
-    for field,value in {"name":"Taylor","business":"Cedar Ridge Repair","location":"St. Albans, WV","email":"taylor@example.invalid","goal":"We repair small engines and need a business website with a quote form."}.items():
+    for field,value in {"name":"Taylor","business":"Cedar Ridge Repair","location":"Charleston, WV","email":"taylor@example.invalid","goal":"We repair small engines and need a business website with a quote form."}.items():
         form.locator(f'[name="{field}"]').fill(value)
     form.locator("select").select_option("new-website")
     form.locator("#insert-template").click()

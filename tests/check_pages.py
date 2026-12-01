@@ -3,6 +3,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 import posixpath
+import re
 
 class Doc(HTMLParser):
     def __init__(self, source):
@@ -48,17 +49,40 @@ for filename, doc in docs.items():
         assert '$750' not in source and '$59/month' not in source, (filename, 'obsolete offer')
     assert doc.forms == (1 if filename == 'contact.html' else 0), (filename, 'form migration')
     print(filename, 'passed headings, links, anchors, and navigation')
-assert docs['pricing.html'].cards == 6
+assert docs['pricing.html'].cards == 9
+pricing = (root / 'pricing.html').read_text()
+for price in ('$595', '$995', '$1,495', '$1,345', '$1,995', '$199/mo', '$159/mo', '$449/mo', '$359/mo', '$797/mo', '$637/mo'):
+    assert price in pricing, ('pricing price missing', price)
+assert "All communication is by email. You'll receive a written scope and quote before any work begins. Half due to start, half before launch (or monthly for care plans)." in pricing
+assert 'under review' not in pricing.lower() and 'draft menu' not in pricing.lower()
 assert (root / 'index.html').read_text().count('<section') == 2
 contact = (root / 'contact.html').read_text()
 assert 'name="website-inquiry"' in contact and 'data-netlify="true"' in contact
 assert 'netlify-honeypot="bot-field"' in contact
+assert 'name="form-name" value="website-inquiry"' in contact
+assert 'Other / not listed' in contact and 'Site Care' in contact and 'Site Growth Plus' in contact
+assert 'Current website (optional)' in contact
+website = re.search(r'<input[^>]*name="currentSite"[^>]*>', contact)
+assert website and 'required' not in website.group(0), 'current website field should stay optional'
+assert 'facebook' not in contact.lower() and 'social' not in contact.lower()
+assert 'does not place an order' not in contact
 privacy = (root / 'privacy.html').read_text()
 assert 'noindex' not in privacy and 'preview-notice' not in privacy, 'privacy page should be public'
+for filename in main_pages + ['privacy.html']:
+    page = (root / filename).read_text()
+    assert 'coalriverstandard@gmail.com' in page, (filename, 'email missing')
+    assert 'Email only' in page, (filename, 'email-only contact missing')
+    assert 'Charleston, WV' in page, (filename, 'location missing')
 not_found = (root / '404.html').read_text()
 assert 'name="robots" content="noindex"' in not_found, '404 should stay noindex'
 for demo in sorted((root / 'demos').glob('*.html')):
     demo_source = demo.read_text()
     assert 'noindex,nofollow' in demo_source, (demo.name, 'demo should stay noindex')
     assert 'FICTIONAL PORTFOLIO DEMONSTRATION' in demo_source, (demo.name, 'fictional demo notice missing')
-print('Passed: short homepage, six packages, public pages without preview notices, and single contact form.')
+banned = re.compile(r'sean|wilmot|albans', re.I)
+for path in root.rglob('*'):
+    if path.is_file():
+        text = path.read_text(encoding='utf-8', errors='replace')
+        match = banned.search(text)
+        assert not match, (path.relative_to(root), match.group(0) if match else '')
+print('Passed: short homepage, build and care prices, public pages, and single contact form.')

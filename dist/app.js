@@ -69,6 +69,41 @@ const inquiryCategories = {
       "Which service or package are you considering, if any?",
       "What information would help us give you a useful answer?"
     ]
+  },
+  "site-care": {
+    "label": "Site Care",
+    "prompts": [
+      "What is your website address, if you already have one?",
+      "What small text or photo updates do you expect in a typical month?",
+      "Do you need hosting included?",
+      "When would you like care to start?"
+    ]
+  },
+  "site-growth": {
+    "label": "Site Growth",
+    "prompts": [
+      "What is your website address, if you already have one?",
+      "Which pages or services should new content focus on?",
+      "How should new leads be tracked?",
+      "When would you like the plan to start?"
+    ]
+  },
+  "site-growth-plus": {
+    "label": "Site Growth Plus",
+    "prompts": [
+      "What is your website address, if you already have one?",
+      "What extra content or ongoing help do you want each month?",
+      "What should the monthly plan cover?",
+      "When would you like the plan to start?"
+    ]
+  },
+  "other": {
+    "label": "Other / not listed",
+    "prompts": [
+      "What do you need, even if it is not listed?",
+      "What should we know about your business or website?",
+      "What would a useful next step look like?"
+    ]
   }
 };
 const form = document.getElementById("lead-form");
@@ -148,7 +183,7 @@ if (form) {
       if (!response.ok) throw new Error("Submission failed");
       form.reset();
       updateCategory();
-      status.textContent = "Thanks—your message was submitted. We’ll review it and reply using the email you provided.";
+      status.textContent = "Thanks—your message was submitted. We’ll reply by email within one business day.";
     } catch {
       status.textContent = "We couldn’t submit your message. Your draft is still here; please try again.";
     } finally {

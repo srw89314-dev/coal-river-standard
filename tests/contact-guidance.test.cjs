@@ -60,7 +60,7 @@ test('notification field label excludes dropdown choices',()=>{
  assert.match(html,/<select id="inquiry-category" name="category" required/);
 });
 test('all categories submit one readable category value',async()=>{
- const cases={'new-website':'New informational website',redesign:'Redesign an existing website',booking:'Online booking or appointments',store:'Online store or product sales',custom:'Custom features or customer accounts','existing-project':'An existing project or website help',general:'A general question'};
+ const cases={'new-website':'New informational website',redesign:'Redesign an existing website',booking:'Online booking or appointments',store:'Online store or product sales',custom:'Custom features or customer accounts','existing-project':'An existing project or website help','site-care':'Site Care','site-growth':'Site Growth','site-growth-plus':'Site Growth Plus',general:'A general question',other:'Other / not listed'};
  for(const [value,label] of Object.entries(cases)){
   const s=setup();s.category.value=value;s.category.events.change();s.message.value='Please provide details about this business website service.';
   await submit(s);assert.equal(s.posts.length,1);assert.equal(s.posts[0].body.get('category'),label);
