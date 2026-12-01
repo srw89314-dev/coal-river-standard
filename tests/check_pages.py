@@ -57,13 +57,19 @@ assert "All communication is by email. You'll receive a written scope and quote 
 assert 'under review' not in pricing.lower() and 'draft menu' not in pricing.lower()
 assert (root / 'index.html').read_text().count('<section') == 2
 contact = (root / 'contact.html').read_text()
-assert 'name="website-inquiry"' in contact and 'data-netlify="true"' in contact
-assert 'netlify-honeypot="bot-field"' in contact
+assert 'name="website-inquiry"' in contact and 'method="POST"' in contact and 'data-netlify="true"' in contact
+assert 'netlify-honeypot="bot-field"' in contact and 'name="bot-field"' in contact
 assert 'name="form-name" value="website-inquiry"' in contact
-assert 'Other / not listed' in contact and 'Site Care' in contact and 'Site Growth Plus' in contact
-assert 'Current website (optional)' in contact
-website = re.search(r'<input[^>]*name="currentSite"[^>]*>', contact)
-assert website and 'required' not in website.group(0), 'current website field should stay optional'
+for field in ('name="name"', 'name="business"', 'type="email"', 'name="email"', 'name="website"', 'name="referral"', 'name="details"', 'name="needs[]"', 'name="customer_actions[]"'):
+    assert field in contact, field
+assert contact.count('name="needs[]"') == 6 and contact.count('name="customer_actions[]"') == 8
+assert 'Email only. We reply within one business day.' in contact
+assert 'nothing is purchased until you approve a written quote' in contact
+website = re.search(r'<input[^>]*name="website"[^>]*>', contact)
+assert website and 'required' not in website.group(0) and 'type="url"' in website.group(0)
+assert 'currentSite' not in contact and 'name="category"' not in contact and 'name="goal"' not in contact
+for choice in ('Google search', 'Referral / word of mouth', 'Saw a site we built', 'Email from us', 'New informational site', 'New site with booking', 'New site with store', 'Improve existing site', 'Monthly care only', 'Find hours &amp; location', 'Call or email you', 'Request a quote', 'Book an appointment', 'Buy products online', 'See your work / gallery', 'Read reviews'):
+    assert choice in contact, choice
 assert 'facebook' not in contact.lower() and 'social' not in contact.lower()
 assert 'does not place an order' not in contact
 privacy = (root / 'privacy.html').read_text()

@@ -70,24 +70,34 @@ with sync_playwright() as pw:
     submit=form.locator('[type="submit"]')
     submit.click()
     assert not captured
-    for field,value in {"name":"Taylor","business":"Cedar Ridge Repair","location":"Charleston, WV","email":"taylor@example.invalid","goal":"We repair small engines and need a business website with a quote form."}.items():
-        form.locator(f'[name="{field}"]').fill(value)
-    form.locator("select").select_option("new-website")
-    form.locator("#insert-template").click()
+    form.locator("#inquiry-name").fill("Taylor")
+    form.locator("#inquiry-business").fill("Cedar Ridge Repair")
+    form.locator("#inquiry-email").fill("not-an-email")
     submit.click()
     assert not captured
-    goal="We repair small engines and need a business website with a quote form."
-    form.locator("textarea").fill(goal)
+    form.locator("#inquiry-email").fill("taylor@example.invalid")
+    form.locator("#inquiry-website").fill("https://example.com")
+    form.locator("#inquiry-referral").select_option("Google search")
+    details="We repair small engines and need a business website with a quote form."
+    form.locator("#inquiry-details").fill(details)
+    form.locator('input[name="needs[]"][value="New informational site"]').check()
+    form.locator('input[name="needs[]"][value="Monthly care only"]').check()
+    form.locator('input[name="customer_actions[]"][value="Request a quote"]').check()
+    form.locator('input[name="customer_actions[]"][value="Find hours & location"]').check()
     submit.click()
     expect(form.locator("#form-status")).to_contain_text("Your draft is still here")
-    expect(form.locator("textarea")).to_have_value(goal)
+    expect(form.locator("#inquiry-details")).to_have_value(details)
     submit.click()
     expect(form.locator("#form-status")).to_contain_text("message was submitted")
-    expect(form.locator("textarea")).to_have_value("")
+    expect(form.locator("#inquiry-details")).to_have_value("")
     assert len(captured)==2 and captured[0]==captured[1]
-    assert captured[0]["category"]==["New informational website"]
     assert captured[0]["form-name"]==["website-inquiry"]
-    assert "New informational website" in captured[0]["subject"][0]
+    assert captured[0]["name"]==["Taylor"]
+    assert captured[0]["business"]==["Cedar Ridge Repair"]
+    assert captured[0]["email"]==["taylor@example.invalid"]
+    assert captured[0]["needs[]"]==["New informational site","Monthly care only"]
+    assert captured[0]["customer_actions[]"]==["Find hours & location","Request a quote"]
+    assert captured[0].get("bot-field",[""])==[""]
     privacy_path = form.locator('a', has_text='Privacy policy').get_attribute('href')
     assert page.request.get(origin + privacy_path).ok
     print(f"{len(pages)} pages × 4 viewports; local inquiry validation, retry and payload passed.")
