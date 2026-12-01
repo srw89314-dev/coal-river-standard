@@ -43,7 +43,8 @@ for filename, doc in docs.items():
     if filename in main_pages:
         assert doc.current == 1, (filename, 'expected one active nav item')
         source = (root / filename).read_text()
-        assert 'noindex,nofollow' in source, (filename, 'private indexing notice missing')
+        assert 'noindex' not in source, (filename, 'public page should be indexable')
+        assert 'preview-notice' not in source, (filename, 'preview notice should be absent')
         assert '$750' not in source and '$59/month' not in source, (filename, 'obsolete offer')
     assert doc.forms == (1 if filename == 'contact.html' else 0), (filename, 'form migration')
     print(filename, 'passed headings, links, anchors, and navigation')
@@ -51,4 +52,13 @@ assert docs['pricing.html'].cards == 6
 assert (root / 'index.html').read_text().count('<section') == 2
 contact = (root / 'contact.html').read_text()
 assert 'name="website-inquiry"' in contact and 'data-netlify="true"' in contact
-print('Passed: short homepage, six packages, private indexing, and single contact form.')
+assert 'netlify-honeypot="bot-field"' in contact
+privacy = (root / 'privacy.html').read_text()
+assert 'noindex' not in privacy and 'preview-notice' not in privacy, 'privacy page should be public'
+not_found = (root / '404.html').read_text()
+assert 'name="robots" content="noindex"' in not_found, '404 should stay noindex'
+for demo in sorted((root / 'demos').glob('*.html')):
+    demo_source = demo.read_text()
+    assert 'noindex,nofollow' in demo_source, (demo.name, 'demo should stay noindex')
+    assert 'FICTIONAL PORTFOLIO DEMONSTRATION' in demo_source, (demo.name, 'fictional demo notice missing')
+print('Passed: short homepage, six packages, public pages without preview notices, and single contact form.')
