@@ -54,6 +54,8 @@ pricing = (root / 'pricing.html').read_text()
 for price in ('$595', '$995', '$1,495', '$1,345', '$1,995', '$199/mo', '$159/mo', '$449/mo', '$359/mo', '$797/mo', '$637/mo'):
     assert price in pricing, ('pricing price missing', price)
 assert "All communication is by email. You'll receive a written scope and quote before any work begins. Half due to start, half before launch (or monthly for care plans)." in pricing
+assert "Founding client offer: 20% off one-time website builds for the first 5 clients. In exchange we ask for a short testimonial and permission to show the finished site in our portfolio." in pricing
+assert "Founding clients — the first clients, for the first year — receive 20% off the list price." in pricing
 assert 'under review' not in pricing.lower() and 'draft menu' not in pricing.lower()
 assert (root / 'index.html').read_text().count('<section') == 2
 contact = (root / 'contact.html').read_text()
