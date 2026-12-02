@@ -35,8 +35,8 @@ Packet version 1.0 | November 15, 2026 | coalriverstandard@gmail.com
 **Backup location restoration instructions and rollback owner**  
 [Enter details]
 
-**Support channel correction window response target and exclusions**  
-[Use accepted terms; do not imply unlimited ongoing changes]
+**Email support, correction window, and exclusions**  
+[Email only. We reply within one business day. Do not imply unlimited ongoing changes.]
 
 **Ongoing care or reports**  
 [None unless separate accepted plan; record scope fee frequency and next report if applicable]

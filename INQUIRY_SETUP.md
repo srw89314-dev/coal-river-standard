@@ -1,21 +1,27 @@
-# Inquiry routing — verified status
-Updated November 15, 2026.
+# Inquiry routing
 
-## Verified by Sean
-- Notification destination coalriverstandard@gmail.com saved and confirmed.
-- Test submitted and initially caught by Netlify spam filtering.
-- Marking the test verified caused email delivery; Sean confirmed arrival November 14.
-- Screenshots show the selected category in the subject, submitted data/message, expected destination, correct Reply-To and reply draft from the business inbox.
-- No reply had to be sent to verify its destination.
+Updated December 2, 2026. The business is fully launched and accepting clients.
 
-## Task 1 completed — notification label cleanup
-- Separate concise “Message category” label; dropdown options are not nested in the label.
-- Submitted category uses a readable label while the browser retains stable keys for choosing prompts.
-- Required validation, prompts, failure preservation and spam controls retained.
-- Actual revised email rendering awaits the next controlled notification; do not call that visual check complete.
+## Where inquiries arrive
 
-## Routine
-Check Netlify's verified and spam submissions periodically. False positives are possible; keep filtering enabled. Verify newly received notification content and reply routing during the consolidated acceptance check.
+The public form is Netlify form `website-inquiry` on contact.html. Notification email goes to coalriverstandard@gmail.com.
 
-## Scope
-No public launch, automated client replies, payments, expanded account access or permanent deletion is enabled by this record. See [master task list](BACKLOG.md) for the remaining work.
+Fields: name, business, email, website (optional), referral, needs[], details, customer_actions[]. The honeypot must stay empty.
+
+Reply by email within one business day. Email only.
+
+## What was confirmed earlier
+
+- The notification destination coalriverstandard@gmail.com was saved and a delivery test was accepted on November 14, 2026.
+- Keep spam filtering on. Check both the inbox and Netlify spam before treating a message as missing.
+
+## Current routine
+
+1. Read the form fields listed above. The older category-and-prompt form is retired.
+2. Record the inquiry in the private copy of the lead tracker.
+3. Reply with [sales/templates/quote-email.md](sales/templates/quote-email.md) or the shorter inquiry-received template in that file.
+4. Do not store passwords, card details, or private customer records.
+
+## Scope of this note
+
+This file records how inquiries are received. It does not approve a signature on the service-agreement draft, open a bank account, or change list prices.

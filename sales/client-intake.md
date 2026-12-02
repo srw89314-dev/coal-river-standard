@@ -1,3 +1,7 @@
 # Client intake
 
-The canonical reusable questionnaire and conditional discovery template is now [client-packet/02_CLIENT_QUESTIONNAIRE.md](../client-packet/02_CLIENT_QUESTIONNAIRE.md). Start with the [packet owner guide](../client-packet/00_OWNER_GUIDE.md). Do not store completed client answers in GitHub.
+Inquiries arrive on the public Netlify form `website-inquiry`. The reusable follow-up questionnaire is [client-packet/02_CLIENT_QUESTIONNAIRE.md](../client-packet/02_CLIENT_QUESTIONNAIRE.md).
+
+Do not store completed client answers in GitHub. Record the lead in the private copy of [lead-tracker.csv](lead-tracker.csv).
+
+Email only. We reply within one business day.

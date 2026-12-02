@@ -1,72 +1,93 @@
 # Service agreement for review
 
-Draft commercial terms for owner and legal review
+**Draft — have a West Virginia attorney review before first use.**
 
-Packet version 1.0 | November 15, 2026 | coalriverstandard@gmail.com
+This draft has not been legally reviewed. Do not describe it as attorney-approved. Fill the project fields before use. Do not sign this file as the final agreement.
 
-DO NOT SIGN THIS DRAFT. Complete the project fields and resolve the review items on the next page before a reviewed version is offered to a client. This packet does not establish that the company is approved to trade.
+Packet version 1.1 | December 2, 2026 | coalriverstandard@gmail.com
 
 **Provider**  
-[Coal River Standard LLC; verify exact legal identity and appropriate notice address]
+Coal River Standard
+
+**Email**  
+coalriverstandard@gmail.com
+
+**Location, when needed**  
+Near Charleston, WV
 
 **Client and authorized representative**  
-[Exact legal name address and role]
+[Legal name, email, and role]
 
-**Effective date agreement version and attached SOW version**  
+**Effective date, agreement version, and attached statement of work**  
 [Enter details]
+
+## Communication
+
+All communication about the project is by email. We reply within one business day.
 
 ## Scope and changes
 
-We perform the deliverables specifically listed in the accepted statement of work. New pages, features, integrations or a changed direction require a written change order accepted by both parties before the additional work begins. The change order states the fee, revised dates and affected acceptance checks.
+Coal River Standard performs the deliverables listed in the accepted statement of work. New pages, features, integrations, or a different direction require a written change order accepted by both parties before that extra work begins. The change order states the fee, the revised dates, and the acceptance checks.
 
-## Client materials and participation
+A written scope and quote are sent before any work begins. Nothing is purchased until the client approves that quote and signs the agreement.
 
-The client supplies accurate business facts and materials it is authorized to use, appoints one approver, provides timely feedback and grants agreed delegated access. We record missing inputs and agree on revised dates where those inputs affect the schedule. We do not request passwords by ordinary email.
+## Client materials
 
-## Fees and third party costs
+The client supplies accurate business facts and materials it is allowed to use, names one approver, and grants only the access the statement of work describes. Passwords are not requested by ordinary email. Missing client materials move the dates that depend on them.
 
-The SOW lists the exact service fee, payment milestones, confirmed applicable taxes and approved external expenses. The proposed standard schedule is 50% to begin and 50% before launch. We obtain written approval before adding a paid asset or subscription. Provider-hosted invoices are used for payments; no card details belong in this packet.
+## Fees
 
-## Review and acceptance
+List prices, unless a founding offer in the quote applies:
 
-Standard packages include two consolidated rounds of revisions within the SOW. The SOW defines review dates and observable acceptance checks. The client approves the exact release in writing before public launch or agreed DNS changes. Silence does not create acceptance.
+- One Page $595
+- Business $995
+- Expanded $1,495
+- Booking from $1,345
+- Starter Store from $1,995
+- Custom by quote
 
-## Documents that govern
+Half is due to start. Half is due before launch. Care plans are billed monthly. Taxes, domains, platform subscriptions, and approved third-party costs are separate unless the quote says they are included. Hosting is included only when a care plan includes it.
 
-**Order of precedence**  
-[LEGAL REVIEW: define how the agreement SOW and accepted changes interact; resolve contradictions before acceptance]
+No card numbers belong in email or in this packet. Invoices go through the provider's hosted payment page.
 
+## Founding offers
 
-# Service agreement ownership and review items
+Use only the offer written on the quote.
 
-Continue the agreement draft on the preceding page
+Founding client offer: 20% off one-time website builds for the first 5 clients. In exchange we ask for a short testimonial and permission to show the finished site in our portfolio.
 
-Packet version 1.0 | November 15, 2026 | coalriverstandard@gmail.com
+Founding care discount = 20% off the first year. Current founding care prices are Site Care $159/mo, Site Growth $359/mo, and Site Growth Plus $637/mo. List care prices are Site Care $199/mo, Site Growth $449/mo, and Site Growth Plus $797/mo.
 
-Project reference [reference] • Agreement version [same version] • DO NOT SIGN THIS DRAFT
+## Care plans
 
-## Ownership licenses and publicity
+A care plan is optional. After the first year it continues month to month. Either party may end it by email with 30 days' notice. After the first year, the monthly fee is the list price unless a new written quote says otherwise.
 
-The SOW distinguishes client content, specified custom deliverables, reusable provider tools and third-party assets. Identify the rights that transfer or are licensed and when that occurs. Do not promise ownership of third-party services, fonts, open-source dependencies or material the provider cannot transfer. Portfolio or testimonial permission is a separate optional decision.
+## Cancellation and the starting payment
 
-**Rights transfer and reusable material license**  
-[LEGAL REVIEW: insert reviewed transfer/license wording and conditions]
+If the client cancels by email before Coal River Standard starts the work in the statement of work, the starting payment is refunded, less any third-party cost already paid with the client's written approval.
 
-## Hosting launch and support
+If the client cancels after that work has started, the starting payment is applied to work performed. When the value of work performed is less than the starting payment, the difference is refunded. When it is more, the client pays for work performed, not above the agreed fee. The half due before launch is not owed if the project stops before launch, except for work already performed beyond the starting payment.
 
-The client retains agreed control of its domain and provider accounts. The SOW names the hosting operator, payer, backup and rollback owner, support channel, correction window and response target. No 24-hour or unlimited support is promised. Launch requires exact-version approval and satisfaction of the agreed payment conditions.
+## Ownership
 
-## Results privacy and third party services
+The client keeps ownership of content, names, and materials the client supplies.
 
-We do not guarantee rankings, traffic, leads, revenue or uninterrupted third-party availability. The SOW identifies privacy, accessibility, product-policy, tax-setting and regulated-industry responsibilities and any specialist assistance. Client or personal information is restricted to the approved project process; credentials and card details are not collected in ordinary project documents.
+Once the project fee is paid in full, the client owns the finished website created for that project. Coal River Standard keeps its pre-existing tools and methods, and licenses the client to keep using those items as part of that finished site. Third-party software, fonts, platforms, and stock remain under their own licenses. Portfolio or testimonial use requires the separate permission in the quote or the portfolio form.
 
-## Terms still requiring professional review
+## Results and liability
 
-LEGAL REVIEW: cancellation and refunds for work already performed; treatment of starting payments; termination and suspension with notice and cure periods; late payment; chargebacks; confidentiality and data incidents; warranty and remedies; liability allocation; governing law and disputes; notices; electronic acceptance; document precedence; and the ownership/license clause above. No fixed fees, nonrefundable-deposit rule or liability cap is invented here.
+Coal River Standard does not guarantee rankings, traffic, leads, revenue, or uninterrupted third-party services.
 
-## Acceptance only after review
+Liability for a project is capped at the fees the client actually paid Coal River Standard for that project. This cap does not apply where the law does not allow a cap.
 
-Provider authorized name / signature / date: [complete in reviewed version]
-Client authorized name / signature / date: [complete in reviewed version]
-Accepted agreement and SOW versions: [references]. Retain a copy and the acceptance evidence for both parties.
+## Governing law
 
+West Virginia law governs this agreement, without regard to conflict-of-law rules.
+
+## Acceptance
+
+Provider: Coal River Standard / email acceptance from coalriverstandard@gmail.com / date  
+Client authorized representative / email acceptance / date  
+Accepted quote and statement-of-work versions: [references]
+
+Keep a copy of the acceptance email for both parties.

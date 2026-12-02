@@ -7,7 +7,7 @@ Packet version 1.0 | November 15, 2026 | coalriverstandard@gmail.com
 **Project reference and accepted agreement SOW and changes**  
 [Enter details]
 
-**Private preview URL and release identifier**  
+**Review URL and release identifier**  
 [Enter details]
 
 **Authorized client approver and review date**  

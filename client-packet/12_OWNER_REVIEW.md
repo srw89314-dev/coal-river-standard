@@ -9,18 +9,16 @@ Task 2 delivers consolidated blank templates. It does not complete business appr
 ## Owner decisions
 
 - [ ] Exact seller identity formation details notice address and required approvals verified.
-- [ ] Support channel client review period correction window response target and exclusions chosen.
+- [ ] Email-only support, the one-business-day reply, and the care-plan notice period are the current defaults.
 - [ ] Domain hosting accounts fees renewal payer and backup responsibilities chosen.
 - [ ] Analytics provider supported events privacy owner access and costs validated before promising delivery.
 - [ ] Tax treatment payment provider and invoice calculations checked before live billing.
 - [ ] Private project storage and document version process ready before actual client records.
 ## Agreement review
 
-- [ ] Scope precedence ownership transfer and reusable material license completed.
-- [ ] Starting payment cancellation refunds suspension termination and notice rules reviewed.
-- [ ] Confidentiality privacy incidents accessibility roles warranty and remedies reviewed.
-- [ ] Liability allocation disputes governing law and electronic acceptance reviewed.
-- [ ] No unresolved LEGAL REVIEW placeholders remain in a version offered for signature.
+- [ ] A West Virginia attorney reviews the draft before the first client signs it.
+- [ ] Do not describe the draft as legally reviewed.
+- [ ] Cancellation, ownership after full payment, the fee cap on liability, and West Virginia governing law stay as written unless that attorney changes them.
 ## Acceptance and retention
 
 Record the exact accepted versions, authorized approvers and dates. Preserve signed documents and approval evidence privately. Do not treat a proposal, payment screenshot or unanswered message as acceptance of all terms.

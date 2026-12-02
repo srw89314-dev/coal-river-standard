@@ -1,37 +1,24 @@
-# Private-to-public launch plan
+# Sales operating notes
 
-## Gate 1 — owner decisions
+The public site is launched and accepting clients. Keep using [offer.md](offer.md) and [lead-response-playbook.md](lead-response-playbook.md).
 
-- Confirm required business approvals, client paperwork, and invoicing readiness before accepting paid projects
-- Confirm the public business email and form-notification destination
-- Use the approved [pricing menu](offer.md) consistently; care pricing is undecided and no founding-client limit is assumed
-- Confirm whether to publish a phone number or mailing address
-- Choose a domain and register it in the owner's account
-- Approve the final wording and design on phone and desktop
+## Each business day
 
-## Gate 2 — technical readiness
+- Check the Netlify form `website-inquiry`, including spam
+- Reply by email within one business day
+- Add or update [lead-tracker.csv](lead-tracker.csv)
+- Quote from the current list prices and the two founding offers
+- Send a written scope and quote before any work begins
+- Collect half to start and half before launch, or monthly for a care plan
+- Get written permission before showing a client's name, site, or testimonial
 
-- Add the confirmed Netlify Forms email notification
-- Submit one realistic inquiry and verify it appears in Netlify and reaches the notification inbox
-- Connect the custom domain and wait for HTTPS to become active
-- Update the canonical URL and social metadata to the custom domain
-- Add `robots.txt` and `sitemap.xml` for the final domain
-- Check every navigation link, form state, privacy link, price, and policy date
+## Do not
 
-## Gate 3 — controlled public launch
+- Publish a personal name, a street address, or another contact method
+- Promise rankings, traffic, or revenue
+- Treat a form submission as a purchase
+- Offer the founding build discount after five clients have used it
 
-- Obtain explicit owner approval to remove Netlify team-login protection
-- Remove prelaunch notices/noindex only as part of the approved launch
-- Remove the protection
-- Test the public site in a signed-out browser
-- Submit a final production inquiry and verify receipt
-- Confirm the GitHub repository remains private
-- Record the launch date and final deployed commit
+## Still separate from sales copy
 
-## First-week operating rhythm
-
-- Check Netlify Forms every business day, including spam
-- Reply to genuine leads the same business day when practical
-- Track which outreach message or referral produced each lead
-- Preserve each accepted SOW; quote out-of-scope work separately
-- Collect written permission before displaying a client's name, work, review, or results
+Banking, tax treatment, and attorney review of the service-agreement draft stay on the operations list. They do not change the public prices or the email-only reply promise.

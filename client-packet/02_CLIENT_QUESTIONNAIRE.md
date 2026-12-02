@@ -14,14 +14,14 @@ Project reference [reference] • Date [date]. Complete this page in your own wo
 **Primary contact and authorized decision maker**  
 [Enter details]
 
-**Contact email and phone**  
-[For project communication; state which may be public]
+**Contact email**  
+[Project email. Coal River Standard replies by email only.]
 
 **Location timezone service area and opening hours**  
 [Enter details]
 
-**Current website domain and social links**  
-[State who controls the domain and website accounts]
+**Current website, if any**  
+[Optional. State who controls the domain and website accounts.]
 
 ## What should visitors do
 
@@ -51,7 +51,7 @@ Project reference [reference] • Date [date]. Complete this page in your own wo
 
 # Website feature discovery
 
-Client and Sean complete only relevant sections
+The client and Coal River Standard complete only relevant sections
 
 Packet version 1.0 | November 15, 2026 | coalriverstandard@gmail.com
 

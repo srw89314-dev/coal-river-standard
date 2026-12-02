@@ -1,23 +1,37 @@
-# First outreach message
+# Outreach message
 
-## Personal message
+The business is fully launched and accepting clients. Send email only. We reply within one business day. Personalize every message. Do not send mass messages or promise traffic, rankings, or revenue.
 
-Hi [First name] — I’m launching Coal River Standard to help local businesses improve how they look and convert customers online.
+## First note
 
-I noticed [one specific, respectful observation about their current website or online presence]. I’d like to put together a free homepage direction showing how the business could look clearer and more professional on a phone.
+Subject: Coal River Standard — a website idea for [Business name]
 
-There’s no obligation. If the direction is useful, I can suggest a package from my website menu and send an exact scope and quote. Informational websites start at $595; the right option depends on the pages and features you need.
+Hi [First name],
 
-Would you be open to seeing a homepage idea for [Business name]?
+Coal River Standard builds clear websites for local businesses. I noticed [one specific, respectful observation about the current website].
+
+Informational websites start at $595. Monthly care starts at $199/mo. The right choice depends on what visitors need to do.
+
+There is no obligation. If you want a written scope and price, reply to this email.
+
+Coal River Standard  
+coalriverstandard@gmail.com  
+Near Charleston, WV
 
 ## Follow-up after four or five business days
 
-Hi [First name] — just following up on the homepage idea for [Business name]. I’m keeping the first projects intentionally small and local, so I can give each one close attention. If improving the website is not a priority right now, no problem at all.
+Subject: Coal River Standard — following up for [Business name]
 
-## Prelaunch boundary
+Hi [First name],
 
-Draft only. Do not send outreach until business and outreach readiness are confirmed. No first-three-client limit or discounted founding price is approved by this script.
+Following up on the note about [Business name]. If a clearer website is still useful, reply and we will send a written scope and quote. If the timing is not right, no action is needed.
 
-## Outreach rule
+Email only. We reply within one business day.
 
-Personalize every message. Contact a small number of genuinely suitable businesses. Do not send mass messages or make claims about traffic, rankings, or revenue that cannot be supported.
+Coal River Standard  
+coalriverstandard@gmail.com  
+Near Charleston, WV
+
+## Offer boundary
+
+Use the prices in [offer.md](offer.md). The founding build discount applies only to the first 5 clients, and only when it is still available in the lead tracker. Do not offer it in a cold email unless a slot is open and the business is a real fit.

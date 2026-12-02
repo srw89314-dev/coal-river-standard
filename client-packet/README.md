@@ -4,7 +4,7 @@ Version 1.0 • November 15, 2026 • Task 2 complete for template preparation o
 
 Canonical reusable source templates for Coal River Standard. Only blank templates belong in GitHub. Keep actual client answers, agreements, approvals, invoices, identifiers and access references in restricted project storage. Do not put passwords or payment-card data in project documents.
 
-The service agreement is a review draft and must not be offered for signature with unresolved terms. See the owner review checklist. This packet does not complete business approvals, payment setup, analytics validation or public launch.
+The service agreement is a draft. Have a West Virginia attorney review it before first use. Do not describe it as legally reviewed. The public site is launched and accepting clients.
 
 ## Contents
 
@@ -28,8 +28,8 @@ The service agreement is a review draft and must not be offered for signature wi
 
 Start with the owner guide. Copy the relevant templates into one private project and replace placeholders. Use one project reference and dated versions throughout. Send only the relevant client pages; preserve accepted versions and approval evidence. The editable Word edition is the owner-facing packet; these Markdown files are the maintained source. Update both together when terms change.
 
-Package prices are the approved build prices, not monthly care subscriptions. Support, refunds, ownership/license terms, taxes and any recurring services must be resolved before a real agreement or invoice is issued.
+Build prices and monthly care prices are the current published menu, including both founding offers. Email only. We reply within one business day.
 
 ## Reconciliation and validation
 
-Adapted the existing business intake/proposal and Showroom operations drafts rather than merging old work wholesale. Replaced provisional prices and recurring-care promises with approved package references and explicit unresolved terms. Verified the 16-page Word rendering, approved package prices, 50/50 example, separate invoice/project balances and template links. Legal review and owner decisions remain pending.
+Adapted the existing business intake and proposal drafts. December 2, 2026 update aligned the templates with the launched offer: current build prices, monthly care, both founding offers, email-only contact, and brand-only identity. The agreement draft still needs a West Virginia attorney to review it before first use.

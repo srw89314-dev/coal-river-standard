@@ -86,8 +86,8 @@ Basic measurement setup is included only as the specifically defined deliverable
 **Launch window rollback owner and handoff contents**  
 [Enter details]
 
-**Correction window support channel response target and exclusions**  
-[Enter actual agreed terms; maintenance is none unless separately accepted]
+**Correction window, email support, response, and exclusions**  
+[Email only. We reply within one business day. A care plan is included only when this statement of work names the plan and monthly price.]
 
 ## Exact version acceptance
 

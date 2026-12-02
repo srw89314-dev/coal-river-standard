@@ -41,11 +41,17 @@ Confirm registered seller details before using this proposal. A proposal starts 
 | Payment milestones | [amounts and dates adding to the agreed total] |
 | Target delivery and dependencies | [content access feedback and review dates] |
 
-Standard website packages include two consolidated rounds of in-scope revisions. Extra pages, integrations or changed direction require a change order. Ongoing care or reporting is not included unless separately accepted.
+Standard website packages include two consolidated rounds of in-scope revisions. Extra pages, integrations, or a changed direction require a change order. A care plan is optional and uses the published monthly prices. It is not included unless the quote lists it.
+
+Half is due to start, and half is due before launch (or monthly for care plans).
+
+Founding client offer: 20% off one-time website builds for the first 5 clients. In exchange we ask for a short testimonial and permission to show the finished site in our portfolio.
 
 ## Next step
 
-Confirm the direction, then complete the reviewed agreement and statement of work. Proposal approval alone does not authorize extra work, a charge, or public launch.
+Reply by email to confirm the direction, then complete the statement of work and the agreement. Nothing is purchased until you approve a written quote and sign the agreement.
+
+Email only. We reply within one business day.
 
 **Client direction approval and date**  
 [Name role approved proposal version and evidence reference]

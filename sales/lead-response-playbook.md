@@ -1,61 +1,46 @@
 # Lead-response playbook
 
+The business is fully launched and accepting clients. Inquiries arrive by the Netlify form `website-inquiry` on contact.html.
+
+Communication is email only at coalriverstandard@gmail.com. We reply within one business day. Sign every message Coal River Standard. Near Charleston, WV, when a location is needed.
+
 ## Response standard
 
-- Reply during the same business day when practical.
-- Personalize every response using the business name and the goal they submitted.
-- Do not promise rankings, traffic, leads, revenue, or a launch date before reviewing the project.
-- Move qualified leads toward one short conversation and a written proposal.
+- Reply by email within one business day.
+- Personalize every response with the business name and what the inquiry asked for.
+- Do not promise rankings, traffic, leads, revenue, or a launch date before the scope is reviewed.
+- Nothing is purchased until the client approves a written quote and signs the agreement.
 
-## First response
+Use these templates:
 
-Subject: Coal River Standard — [Business name]
+- [Inquiry received](templates/inquiry-received.md)
+- [Follow-up after no reply (3 business days)](templates/follow-up-no-reply.md)
+- [Written quote](templates/quote-email.md)
 
-Hi [First name],
+## Qualification
 
-Thanks for telling me about [Business name]. I saw that you want the website to help with [briefly restate their goal]. I’m going to review the current online presence before suggesting a direction.
+Before a quote, confirm:
 
-The next useful step is a few details about the business, the customers you most want to reach, and what visitors should be able to do. We can handle this by email, or arrange a short call if you prefer.
+- The business and email contact are real
+- The request fits a package in [offer.md](offer.md), or needs a custom quote
+- The client can provide lawful content and photos
+- One person can approve the work
+- The price and payment schedule are realistic
+- Booking, store, or custom needs are identified before a fixed price is sent
 
-There is no obligation. If the project looks like a fit, I’ll send a clear scope, price, and timeline in writing before asking you to commit.
+## From inquiry to quote
 
-Sean  
-Coal River Standard
+1. Read the Netlify form submission. Fields are: name, business, email, website (optional), referral, needs[], details, and customer_actions[]. Ignore an empty honeypot. Check the spam folder before treating a message as missing.
+2. Add one row to [lead-tracker.csv](lead-tracker.csv). Do not create a second row when a notification and the form record are the same inquiry.
+3. Reply in the email thread to the address the client submitted. Use the inquiry-received template. Do not ask for passwords, card details, or private customer records.
+4. When the scope is clear, send the quote template with the service agreement draft attached only after the draft banner is still in place and the project fields are filled. A final client signature waits on attorney review of that draft before first real use.
+5. If there is no reply, send the three-business-day follow-up once. Then wait, or mark the lead lost if they decline.
+6. A lead becomes a paid project only after a written quote is approved, the agreement is signed, and the starting half is paid.
 
 ## If the lead is not a fit
 
-Hi [First name],
+Say so plainly, thank them, and do not invent a referral. Sign Coal River Standard.
 
-Thank you for reaching out. Based on what you need, I don’t think Coal River Standard is the right fit. I’d rather be straightforward than push you into the wrong project.
+## Founding offers
 
-[Optional: one useful next step or referral, only if genuine.]
-
-I appreciate you considering Coal River Standard.
-
-## Follow-up after three business days
-
-Hi [First name],
-
-I wanted to follow up on the website conversation for [Business name]. If improving the site is still a priority, I’d be glad to continue by email or arrange a short call. If the timing is not right, no problem at all.
-
-## Qualification notes
-
-Before proposing work, confirm:
-
-- The business and primary contact are real and reachable
-- The requested site fits a package from [the approved menu](offer.md), or needs custom discovery
-- The owner can provide lawful content and photos
-- One person can approve the work
-- The price and payment schedule are realistic for the prospect
-- Any ecommerce, booking, legal, accessibility, or regulated-industry needs are identified early
-
-## From inquiry to proposal
-
-1. Check the business inbox and both Netlify Forms queues. Use the submission ID to avoid creating a second lead when a notification and its form record refer to the same inquiry. Review possible false positives before marking anything as verified.
-2. Keep a private record of the business, contact, category, original goal, source, received date, current stage and next action. When the business workbook is in approved storage, use the matching client/contact/project references and put the follow-up in Actions.
-3. Reply in the existing email thread after checking that Reply-To is the submitted address. Ask only the questions needed to decide fit. Email discovery is fine for simple builds. Use a short call when the scope, authority or integration needs discussion.
-4. Route informational sites to the published page limits. For booking or shopping, confirm the existing platform, catalog or workflow first. Route accounts, migrations and unusual integrations to discovery before quoting. Route existing client issues to their existing project record instead of opening a sales lead.
-5. When qualified, prepare a versioned [proposal](../client-packet/03_PROPOSAL.md) and [statement of work](../client-packet/04_STATEMENT_OF_WORK.md). Record who approves it and which content, access, tax treatment, vendor fees or support terms still need confirmation. Send a final quote only after pricing and scope are clear.
-6. Set a follow-up for three business days after the first response. When a lead replies, update the next action. After the follow-up, leave the record waiting for the prospect or close it if they decline. A lead becomes an active paid project only after the reviewed agreement, agreed starting payment and required client inputs are in place.
-
-Private preview inquiries are for controlled testing while sales intake awaits launch.
+Track the build discount in the tracker. It covers the first 5 clients only. The care discount is 20% off the first year and is separate from that count. State both offers only when they apply, using the wording in [offer.md](offer.md).

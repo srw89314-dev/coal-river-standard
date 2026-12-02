@@ -25,9 +25,25 @@ Basic analytics setup, owner access and relevant contact-event tracking are inte
 
 ## Separate costs and services
 
-Identify domain, hosting, software subscriptions, processing costs, approved external expenses and applicable taxes separately. Do not add a client card surcharge by default. Monthly reporting or care needs its own agreed scope and price; no recurring care price is set in this packet.
+Identify domain registration, software subscriptions, processing costs, approved external expenses, and applicable taxes separately. Do not add a client card surcharge by default. Hosting is included with a care plan and quoted separately when there is no care plan.
+
+## Monthly care
+
+| Plan | List price | Founding price, first year |
+| --- | --- | --- |
+| Site Care | $199/mo | $159/mo |
+| Site Growth | $449/mo | $359/mo |
+| Site Growth Plus | $797/mo | $637/mo |
+
+Founding care discount = 20% off the first year. After that year, care is month to month at the list price unless a new written quote says otherwise. Either party may end it by email with 30 days' notice.
+
+## Founding build offer
+
+Founding client offer: 20% off one-time website builds for the first 5 clients. In exchange we ask for a short testimonial and permission to show the finished site in our portfolio.
 
 ## Payment schedule
 
-For standard packages, the proposed schedule is 50% to begin and 50% before launch, confirmed in the agreement. Custom work may use milestones. For a $995 service fee alone, those service installments are $497.50 each; taxes and approved expenses must be allocated separately. A starting payment is part of the total, not an extra charge.
+The client receives a written scope and quote before any work begins. Half is due to start, and half is due before launch (or monthly for care plans). For a $995 service fee alone, those halves are $497.50 each. Taxes and approved expenses are allocated separately. A starting payment is part of the total, not an extra charge.
+
+Email only. We reply within one business day.
 
